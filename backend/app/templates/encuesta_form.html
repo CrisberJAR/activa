@@ -33,10 +33,10 @@
   <div class="card mb-3">
     <div class="card-header fw-semibold">Datos del cliente</div>
     <div class="card-body row g-3">
-      <div class="col-md-6">{{ c.texto("nombre", "Nombre completo") }}</div>
-      <div class="col-md-6">{{ c.texto("telefono", "Teléfono", tipo="tel", extra='placeholder="9XXXXXXXX" maxlength="11"') }}</div>
+      <div class="col-md-6">{{ c.texto("nombre", "Nombre completo", extra='placeholder="Ej.: Rosa Quispe Tarazona"') }}</div>
+      <div class="col-md-6">{{ c.texto("telefono", "Teléfono", tipo="tel", extra='placeholder="Ej.: 987654321" maxlength="11"') }}</div>
       <div class="col-md-6">
-        {{ c.texto("zona", "Zona", extra='list="lista-zonas"') }}
+        {{ c.texto("zona", "Zona", extra='list="lista-zonas" placeholder="Ej.: Amarilis"') }}
         <datalist id="lista-zonas">{% for z in zonas %}<option value="{{ z }}">{% endfor %}</datalist>
       </div>
       <div class="col-md-6">{{ c.opciones("sector", "Sector") }}</div>
@@ -46,9 +46,9 @@
   <div class="card mb-3">
     <div class="card-header fw-semibold">Negocio</div>
     <div class="card-body row g-3">
-      <div class="col-md-4">{{ c.texto("ingreso_mensual", "Ingreso mensual (S/)", tipo="number", extra='step="0.01" min="0.01"') }}</div>
-      <div class="col-md-4">{{ c.texto("anios_negocio", "Años con el negocio", tipo="number", extra='min="0" max="80"') }}</div>
-      <div class="col-md-4">{{ c.texto("trabajadores", "Trabajadores", tipo="number", extra='min="0" max="500"') }}</div>
+      <div class="col-md-4">{{ c.texto("ingreso_mensual", "Ingreso mensual (S/)", tipo="number", extra='step="0.01" min="0.01" placeholder="Ej.: 2500"') }}</div>
+      <div class="col-md-4">{{ c.texto("anios_negocio", "Años con el negocio", tipo="number", extra='min="0" max="80" placeholder="Ej.: 8"') }}</div>
+      <div class="col-md-4">{{ c.texto("trabajadores", "Trabajadores", tipo="number", extra='min="0" max="500" placeholder="Ej.: 1 (0 si trabaja solo)"') }}</div>
       <div class="col-md-4">{{ c.opciones("frecuencia_ingresos", "Frecuencia de ingresos") }}</div>
       <div class="col-md-4">{{ c.opciones("garantia", "Garantía") }}</div>
       <div class="col-md-4">{{ c.sino("credito_vigente", "¿Tiene crédito vigente?") }}</div>
@@ -64,8 +64,8 @@
                   placeholder="Ej.: comprar semillas y abono antes de las lluvias">{{ v.get('necesidad') or '' }}</textarea>
         {{ c.error("necesidad") }}
       </div>
-      <div class="col-md-4">{{ c.texto("monto", "Monto (S/)", tipo="number", extra='step="0.01" min="0.01"') }}</div>
-      <div class="col-md-4">{{ c.texto("plazo_meses", "Plazo deseado (meses)", tipo="number", extra='min="1" max="60"') }}</div>
+      <div class="col-md-4">{{ c.texto("monto", "Monto (S/)", tipo="number", extra='step="0.01" min="0.01" placeholder="Ej.: 3000"') }}</div>
+      <div class="col-md-4">{{ c.texto("plazo_meses", "Plazo deseado (meses)", tipo="number", extra='min="1" max="60" placeholder="Ej.: 6"') }}</div>
       <div class="col-md-4">{{ c.opciones("temporada_necesidad", "Temporada de mayor necesidad") }}</div>
       <div class="col-md-4">{{ c.opciones("riesgo_principal", "Riesgo principal") }}</div>
       <div class="col-md-4">{{ c.opciones("contacto_preferido", "Contacto preferido") }}</div>

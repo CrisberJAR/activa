@@ -56,7 +56,7 @@
         </select>
         {{ c.error("tipo_cliente") }}
       </div>
-      <div class="col-md-4">{{ c.texto("zona", "Zona") }}</div>
+      <div class="col-md-4">{{ c.texto("zona", "Zona", extra='placeholder="Ej.: Amarilis, Pillco Marca"') }}</div>
       <div class="col-md-4">
         <label class="form-label" for="segmento">Segmento (opcional)</label>
         <select class="form-select{{ c.invalido('segmento') }}" id="segmento" name="segmento">
@@ -87,21 +87,21 @@
   <div class="card mb-3">
     <div class="card-header fw-semibold">Público y necesidad</div>
     <div class="card-body row g-3">
-      <div class="col-md-6">{{ c.texto("publico_objetivo", "Público objetivo") }}</div>
-      <div class="col-md-6">{{ c.texto("necesidad", "Riesgo o necesidad que atiende") }}</div>
+      <div class="col-md-6">{{ c.texto("publico_objetivo", "Público objetivo", extra='placeholder="Ej.: Mototaxistas de Pillco Marca"') }}</div>
+      <div class="col-md-6">{{ c.texto("necesidad", "Riesgo o necesidad que atiende", extra='placeholder="Ej.: Poner a punto el vehículo antes de las lluvias"') }}</div>
     </div>
   </div>
 
   <div class="card mb-3">
     <div class="card-header fw-semibold">Condiciones, duración y meta</div>
     <div class="card-body row g-3">
-      <div class="col-6 col-md-3">{{ c.texto("monto_maximo", "Monto máximo S/ (opcional)", tipo="number", extra='min="1" step="0.01"', requerido=false) }}</div>
-      <div class="col-6 col-md-3">{{ c.texto("plazo_meses", "Plazo (meses)", tipo="number", extra='min="1" max="60"') }}</div>
-      <div class="col-6 col-md-3">{{ c.texto("periodo_gracia_meses", "Periodo de gracia (meses)", tipo="number", extra='min="0" max="6"') }}</div>
-      <div class="col-6 col-md-3">{{ c.texto("meta_creditos", "Meta (créditos)", tipo="number", extra='min="1"') }}</div>
+      <div class="col-6 col-md-3">{{ c.texto("monto_maximo", "Monto máximo S/ (opcional)", tipo="number", extra='min="1" step="0.01" placeholder="Ej.: 5000"', requerido=false) }}</div>
+      <div class="col-6 col-md-3">{{ c.texto("plazo_meses", "Plazo (meses)", tipo="number", extra='min="1" max="60" placeholder="Ej.: 6"') }}</div>
+      <div class="col-6 col-md-3">{{ c.texto("periodo_gracia_meses", "Periodo de gracia (meses)", tipo="number", extra='min="0" max="6" placeholder="Ej.: 0 o 1"') }}</div>
+      <div class="col-6 col-md-3">{{ c.texto("meta_creditos", "Meta (créditos)", tipo="number", extra='min="1" placeholder="Ej.: 20"') }}</div>
       <div class="col-6 col-md-4">{{ c.texto("fecha_inicio", "Inicio", tipo="date") }}</div>
-      <div class="col-6 col-md-4">{{ c.texto("duracion_semanas", "Duración (semanas)", tipo="number", extra='min="1" max="26"') }}</div>
-      <div class="col-md-4">{{ c.texto("presupuesto_difusion", "Presupuesto de difusión S/", tipo="number", extra='min="0" step="0.01"') }}</div>
+      <div class="col-6 col-md-4">{{ c.texto("duracion_semanas", "Duración (semanas)", tipo="number", extra='min="1" max="26" placeholder="Ej.: 8"') }}</div>
+      <div class="col-md-4">{{ c.texto("presupuesto_difusion", "Presupuesto de difusión S/", tipo="number", extra='min="0" step="0.01" placeholder="Ej.: 500"') }}</div>
     </div>
   </div>
 

@@ -18,7 +18,7 @@
           <div class="mb-3">{{ c.texto("nombre", "Nombre", extra='placeholder="Ej.: Mercado Modelo – noviembre"') }}</div>
           <div class="mb-3">
             <label class="form-label" for="descripcion">Descripción (opcional)</label>
-            <textarea class="form-control{{ c.invalido('descripcion') }}" id="descripcion" name="descripcion" rows="2">{{ v.get('descripcion') or '' }}</textarea>
+            <textarea class="form-control{{ c.invalido('descripcion') }}" id="descripcion" name="descripcion" rows="2" placeholder="Ej.: Comerciantes del Mercado Modelo antes de Navidad">{{ v.get('descripcion') or '' }}</textarea>
             {{ c.error("descripcion") }}
           </div>
           <div class="row">
