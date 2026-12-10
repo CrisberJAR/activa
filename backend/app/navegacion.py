@@ -7,14 +7,18 @@ MENU = [
     {"modulo": None, "opciones": [
         {"titulo": "Panel", "icono": "speedometer2", "url": "/panel", "roles": TODOS},
     ]},
+    # Comercial sigue el orden de la línea de tiempo de la exposición:
+    # clima → bloques → encuestas → análisis → modelo → campañas → Uku → interesados.
     {"modulo": "Comercial", "opciones": [
-        {"titulo": "Prospectos", "icono": "person-plus", "url": "/prospectos", "roles": COMERCIAL},
-        {"titulo": "Campañas", "icono": "megaphone", "url": "/campanas", "roles": COMERCIAL},
-        {"titulo": "Interesados (chatbot)", "icono": "chat-heart", "url": "/interesados", "roles": COMERCIAL},
-        {"titulo": "Encuestas", "icono": "clipboard-check", "url": "/encuestas", "roles": COMERCIAL},
-        {"titulo": "Bloques", "icono": "collection", "url": "/bloques", "roles": COMERCIAL},
-        {"titulo": "Análisis de bloque", "icono": "graph-up", "url": "/analisis", "roles": COMERCIAL},
         {"titulo": "Clima y estación (IoT)", "icono": "cloud-sun", "url": "/clima", "roles": COMERCIAL},
+        {"titulo": "Bloques", "icono": "collection", "url": "/bloques", "roles": COMERCIAL},
+        {"titulo": "Encuestas", "icono": "clipboard-check", "url": "/encuestas", "roles": COMERCIAL},
+        {"titulo": "Análisis de bloque", "icono": "graph-up", "url": "/analisis", "roles": COMERCIAL},
+        {"titulo": "Modelo de IA", "icono": "cpu", "url": "/analisis/modelo", "roles": COMERCIAL},
+        {"titulo": "Campañas", "icono": "megaphone", "url": "/campanas", "roles": COMERCIAL},
+        {"titulo": "Página pública (Uku)", "icono": "globe2", "url": "/", "roles": COMERCIAL, "nueva_pestana": True},
+        {"titulo": "Interesados (chatbot)", "icono": "chat-heart", "url": "/interesados", "roles": COMERCIAL},
+        {"titulo": "Prospectos", "icono": "person-plus", "url": "/prospectos", "roles": COMERCIAL},
     ]},
     {"modulo": "Negocios", "opciones": [
         {"titulo": "Clientes", "icono": "folder2-open", "url": "/clientes", "roles": ("asesor", "gerente", "analista_riesgos")},
@@ -33,7 +37,6 @@ MENU = [
     {"modulo": "Administración", "opciones": [
         {"titulo": "Usuarios", "icono": "people", "url": "/usuarios", "roles": ("gerente",)},
         {"titulo": "Auditoría", "icono": "journal-text", "url": "/auditoria", "roles": ("gerente",)},
-        {"titulo": "Modelo de IA", "icono": "cpu", "url": "/analisis/modelo", "roles": COMERCIAL},
     ]},
 ]
 

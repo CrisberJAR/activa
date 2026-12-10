@@ -34,7 +34,7 @@
           {% for op in grupo.opciones %}
           {% set activo = ruta == op.url or (op.url != '/panel' and ruta.startswith(op.url ~ '/') and not (op.url == '/analisis' and ruta.startswith('/analisis/modelo'))) %}
           <li class="nav-item">
-            <a class="nav-link {{ 'active' if activo }}" href="{{ op.url }}" {% if activo %}aria-current="page"{% endif %}>
+            <a class="nav-link {{ 'active' if activo }}" href="{{ op.url }}" {% if op.nueva_pestana %}target="_blank" rel="noopener"{% endif %} {% if activo %}aria-current="page"{% endif %}>
               <i class="bi bi-{{ op.icono }}"></i> {{ op.titulo }}</a>
           </li>
           {% endfor %}
